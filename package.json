@@ -1,0 +1,23 @@
+{
+  "name": "scandifans",
+  "version": "1.0.0",
+  "description": "",
+  "main": "export_data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://mdshahed89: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@github.com/mdshahed89/ScandiFans.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mdshahed89/ScandiFans/issues"
+  },
+  "homepage": "https://github.com/mdshahed89/ScandiFans#readme",
+  "dependencies": {
+    "mongoose": "^8.19.1"
+  }
+}

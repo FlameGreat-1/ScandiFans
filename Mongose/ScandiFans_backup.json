@@ -1,0 +1,54 @@
+{
+  "transactions": [],
+  "users": [
+    {
+      "_id": "6839490527d4515a07aef224",
+      "email": "babul@gmail.com",
+      "password": "$2b$10$zSHe78qqosV05vu63.QpweJXHFz4UJ96cHcyVa1QvRIlm0r511Mw.",
+      "onlyFansInfo": {
+        "video": 0,
+        "img": 0,
+        "react": 0,
+        "imgs": [],
+        "videos": ""
+      },
+      "isPlanActive": true,
+      "planDuration": 22,
+      "profileImg": "",
+      "view": 1,
+      "react": 0,
+      "createdAt": "2025-05-30T05:58:29.825Z",
+      "updatedAt": "2025-06-10T10:15:40.552Z",
+      "__v": 1,
+      "userName": "username",
+      "paymentIntentId": "pi_3RUUs6IKUPHAZu5200OMVMXl",
+      "planStartDate": "2025-05-30T15:28:50.434Z",
+      "identity": "Man",
+      "reactedUsers": [],
+      "roel": "User"
+    },
+    {
+      "_id": "6848a36d65d733a494b64b02",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "$2b$10$LsDiyGCYC9K0Z13ta1GV2.TLQFGNy38SzaYkgm7WHdhm3/Z4cKnGG",
+      "onlyFansInfo": {
+        "video": 0,
+        "img": 0,
+        "react": 0,
+        "imgs": [],
+        "videos": ""
+      },
+      "isPlanActive": false,
+      "planDuration": 0,
+      "view": 1,
+      "react": 0,
+      "reactedUsers": [],
+      "role": "Admin",
+      "createdAt": "2025-06-10T21:28:13.389Z",
+      "updatedAt": "2025-06-10T21:40:54.689Z",
+      "__v": 0
+    }
+  ],
+  "memberships": []
+}
